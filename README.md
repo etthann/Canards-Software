@@ -1,6 +1,6 @@
 # Canards Flight Software
 
-Flight firmware for MetRocketry's canard roll-control system. It runs on the custom flight computer I designed, estimates the rocket's attitude and altitude in real time, and steers servo-driven canard fins to keep the rocket from rolling during flight.
+Flight firmware for MetRocketry's canard roll-control system. It runs on the custom flight computer we designed, estimates the rocket's attitude and altitude in real time, and steers servo-driven canard fins to keep the rocket from rolling during flight.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/243b6694-8d06-4e03-a556-ac10d57bade1" alt="Canards flight computer" width="600">
@@ -29,9 +29,9 @@ Each FreeRTOS task is prioritized along the data pipeline, so every stage runs a
 
 Needs the Arm GNU toolchain, CMake and Ninja. Configure with the `Debug` preset, build, then flash with an ST-Link (STM32CubeProgrammer or OpenOCD).
 
-## My role
+## Who built it
 
-I built this firmware as MetRocketry's Control Systems Software Lead: the sensor drivers, the attitude and altitude filters, the flight state machine, the FreeRTOS task structure, the canard roll control, SD logging and the watchdog.
+We built this firmware end to end: the sensor drivers, the attitude and altitude filters, the flight state machine, the FreeRTOS task structure, the canard roll control, SD logging and the watchdog.
 
 ## Related
 
