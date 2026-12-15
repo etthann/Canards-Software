@@ -1,6 +1,6 @@
 # Canards Flight Software
 
-Flight firmware for MetRocketry's canard roll-control system. It runs on the team's custom flight computer, estimates the rocket's attitude and altitude in real time, and steers servo-driven canard fins to keep the rocket from rolling during flight.
+Flight firmware for MetRocketry's canard roll-control system. It runs on the custom flight computer I designed, estimates the rocket's attitude and altitude in real time, and steers servo-driven canard fins to keep the rocket from rolling during flight.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/243b6694-8d06-4e03-a556-ac10d57bade1" alt="Canards flight computer" width="600">
@@ -36,4 +36,4 @@ I built this firmware as MetRocketry's Control Systems Software Lead: the sensor
 ## Related
 
 - [Canards-PCB](https://github.com/etthann/Canards-PCB): the flight computer this firmware runs on
-- Team: [MetRocketry](https://www.linkedin.com/company/metrocketry/)
+- Built for [MetRocketry](https://www.linkedin.com/company/metrocketry/)
