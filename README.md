@@ -29,10 +29,6 @@ Each FreeRTOS task is prioritized along the data pipeline, so every stage runs a
 
 Needs the Arm GNU toolchain, CMake and Ninja. Configure with the `Debug` preset, build, then flash with an ST-Link (STM32CubeProgrammer or OpenOCD).
 
-## Who built it
-
-We built this firmware end to end: the sensor drivers, the attitude and altitude filters, the flight state machine, the FreeRTOS task structure, the canard roll control, SD logging and the watchdog.
-
 ## Related
 
 - [Canards-PCB](https://github.com/etthann/Canards-PCB): the flight computer this firmware runs on
