@@ -31,7 +31,7 @@ Needs the Arm GNU toolchain, CMake and Ninja. Configure with the `Debug` preset,
 
 ## My role
 
-I lead MetRocketry's control systems software subteam. I wrote the sensor drivers, the attitude and altitude filters, and the RTOS task structure, and directed the subteam building the canard control loop.
+I built this firmware as MetRocketry's Control Systems Software Lead: the sensor drivers, the attitude and altitude filters, the flight state machine, the FreeRTOS task structure, the canard roll control, SD logging and the watchdog.
 
 ## Related
 
